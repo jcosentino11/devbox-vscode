@@ -1,0 +1,8 @@
+{
+  "terminal.integrated.profiles.osx": {
+    "devbox": { "path": "/bin/zsh", "args": [] }
+  },
+  "terminal.integrated.defaultProfile.osx": "devbox",
+  "vscode-just.justPath": ".devbox/nix/profile/default/bin/just",
+  "vscode-just.lspPath": ".devbox/nix/profile/default/bin/just-lsp"
+}

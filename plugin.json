@@ -1,0 +1,14 @@
+{
+  "name": "devbox-vscode",
+  "version": "0.1.0",
+  "description": "Wires devbox, direnv and just into VS Code",
+  "packages": ["just@latest", "just-lsp@latest"],
+  "create_files": {
+    "{{ .DevboxProjectDir }}/.vscode/settings.json": "settings.json"
+  },
+  "shell": {
+    "init_hook": [
+      "command -v code >/dev/null && { installed=$(code --list-extensions); for ext in mkhl.direnv nefrob.vscode-just-syntax; do grep -qxi \"$ext\" <<<\"$installed\" || code --install-extension \"$ext\" >/dev/null 2>&1; done; } || true"
+    ]
+  }
+}
