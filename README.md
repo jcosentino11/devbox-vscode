@@ -9,3 +9,5 @@ Devbox plugin that sets up VS Code with direnv and just.
 ```sh
 devbox generate direnv
 ```
+
+Extra extensions go in `.vscode/extensions.json` as usual.
